@@ -1,0 +1,84 @@
+.harvest{
+  --ink:#30231c;
+  --muted:#64534a;
+  --cream:#fbf2e6;
+  --green:#662d37;
+  --deep:#3c1920;
+  --edge:#dcc9ba;
+  --gold:#f6d291;
+}
+.harvest .header{background:#fff9f0}
+.harvest .hero{display:block;background:#f4e4d0;color:var(--ink);min-height:0}
+.editorial-grid{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:35px;padding-block:52px}
+.harvest .hero-copy{padding:0}
+.harvest .hero .eyebrow,.harvest h1 em{color:#8b3a42}
+.harvest .hero .dot{background:#8b3a42}
+.harvest .intro{color:var(--muted)}
+.harvest .hero .button{background:var(--green);color:white}
+.harvest figure.harvest{--gutter:9px;display:grid;grid-template-columns:1.45fr 1fr;grid-template-rows:1fr 1fr;gap:var(--gutter);height:clamp(315px,36vw,500px);margin:0;background:transparent}
+.harvest figure img{height:100%;min-height:0;object-fit:cover;border-radius:4px}
+.harvest figure img:first-child{grid-row:span 2;border-radius:160px 160px 4px 4px}
+.harvest .strip{background:#ebd6bf;border-color:#ddc8b5}
+.harvest .strip-inner span+span{border-color:#d5bda9}
+.harvest .strip i{color:#803f42}
+.harvest .section-heading{display:block}
+.harvest .section-heading p{max-width:470px;margin-top:12px}
+.harvest .catalogue{grid-template-columns:repeat(6,minmax(0,1fr));gap:19px}
+.harvest article{grid-column:span 2;background:#fff9f0}
+.harvest article:first-child,.harvest article:nth-child(2){grid-column:span 3}
+.harvest article img{aspect-ratio:1.65}
+.harvest article:first-child img,.harvest article:nth-child(2) img{aspect-ratio:1.9}
+.harvest article div{padding:20px}
+.harvest article h3{font-size:clamp(1.4rem,3vw,2rem)}
+.harvest .about{background:#ead3bd;color:var(--ink)}
+.harvest .about .eyebrow{color:#8b3a42}
+.harvest .about .dot{background:#8b3a42}
+.harvest form{background:#54252e;border-color:#986777}
+
+.trade{
+  --ink:#14273f;
+  --muted:#41546a;
+  --cream:#f4f7fb;
+  --green:#14273f;
+  --deep:#0b192a;
+  --edge:#d4dde7;
+  --gold:#ffba67;
+  --serif:"DM Sans",system-ui,sans-serif;
+}
+.trade h1,.trade h2,.trade h3{font-weight:700}
+.trade .header{background:white}
+.trade .hero{display:block;min-height:550px;position:relative;isolation:isolate;background:#152841}
+.trade .freight{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:center}
+.trade .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#091525 5%,#091525e8 32%,#09152540 85%)}
+.trade .hero-copy{padding:104px 0 88px}
+.trade .hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.trade .outline{border:1px solid #cfdeee;color:white;background:#10253b55}
+.trade .strip{background:#dfe8f3;border-color:#d0ddea}
+.trade .strip-inner span+span{border-color:#c6d4e4}
+.trade .strip i{color:#224b76}
+.trade .catalogue{grid-template-columns:1fr;gap:9px}
+.trade article{display:grid;grid-template-columns:145px 1fr;background:white}
+.trade article img{height:100%;max-height:105px;aspect-ratio:auto}
+.trade article div{display:grid;grid-template-columns:minmax(120px,1fr) minmax(110px,1fr) auto;align-items:center;gap:15px;padding:15px 24px}
+.trade article p,.trade article a{margin:0}
+.trade article a{color:#174878}
+.trade .about{background:#dfe8f3;color:var(--ink)}
+.trade .about .eyebrow{color:#284d76}
+.trade .about .dot{background:#284d76}
+.trade form{background:#203851;border-color:#61758c}
+.trade .steps li{border-top:3px solid #bd711e}
+.trade .contact .form-help,.harvest .contact .form-help{color:white}
+@media(max-width:760px){
+  .editorial-grid{grid-template-columns:1fr;padding-block:40px;gap:28px}
+  .harvest figure.harvest{height:clamp(240px,58vw,380px)}
+  .harvest .catalogue{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .harvest article,.harvest article:first-child,.harvest article:nth-child(2){grid-column:span 1}
+  .harvest article div{padding:12px}
+  .harvest article:first-child img,.harvest article:nth-child(2) img{aspect-ratio:1.65}
+  .trade .hero{min-height:0}
+  .trade .hero-copy{padding-block:80px}
+  .trade .hero::after{background:linear-gradient(90deg,#091525f5,#0915258a)}
+  .trade article{grid-template-columns:88px 1fr}
+  .trade article img{max-height:none}
+  .trade article div{grid-template-columns:1fr;gap:6px;padding:12px}
+}
