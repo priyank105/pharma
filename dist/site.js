@@ -47,6 +47,6 @@ if (quote) {
       'Please share availability and pricing.'
     ].join('\n'));
 
-    window.location.href = 'mailto:info@nexwaglobaltrade.com?subject=' + subject + '&body=' + body;
+    window.location.href = 'mailto:info@ariveyaglobal.in?subject=' + subject + '&body=' + body;
   });
 }
