@@ -37,7 +37,7 @@ h1,h2,h3{font-family:var(--display);margin:0;line-height:.95;letter-spacing:-.03
 .bar{position:sticky;top:0;z-index:40;background:#0e100fd9;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .bar-row{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:20px}
 .brand{display:inline-flex;align-items:center;gap:10px;font:800 1.2rem/1 var(--display);letter-spacing:.08em}
-.brand img{width:36px;height:34px;object-fit:contain;background:#fff;border-radius:7px;padding:2px}
+.brand img{width:68px;height:36px;object-fit:contain;background:#fff;border-radius:7px;padding:2px 4px}
 #navigation{display:flex;align-items:center;gap:26px;font-size:.9rem;color:#c5ccc5}
 #navigation a:not(.cta):hover{color:var(--lime)}
 .cta{padding:9px 14px;border:1px solid var(--lime);border-radius:8px;color:var(--lime);font-weight:700}

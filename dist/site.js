@@ -37,7 +37,7 @@ if (quote) {
     ].filter(([, field]) => values.get(field))
       .map(([label, field]) => label + ': ' + values.get(field));
     const body = encodeURIComponent([
-      'Hello Nexwa Global Trade,',
+      'Hello AriVeya Global,',
       '',
       ...buyerDetails,
       'Product: ' + values.get('product'),

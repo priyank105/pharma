@@ -237,7 +237,7 @@
 .footer-grid address a{text-decoration:none}
 .footer-grid a:hover{color:#fff}
 .footer-brand .brand{color:#fff}
-.footer-brand .brand img{background:#fff;border-radius:8px;padding:4px;width:48px;height:46px}
+.footer-brand .brand img{background:#fff;border-radius:8px;padding:4px 6px;width:96px;height:52px}
 .footer-brand p{max-width:300px;margin:16px 0 0;font-size:.92rem}
 .site-footer .footer{border-top:1px solid #ffffff1f;color:#9fb1c4}
 @media(max-width:900px){.footer-grid{grid-template-columns:1fr 1fr}.footer-brand{grid-column:1/-1}}

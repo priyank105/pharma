@@ -1,7 +1,7 @@
 const hindi = new Map(`
 A merchant exporter based in Pune|पुणे स्थित मर्चेंट निर्यातक
 About|हमारे बारे में
-About Nexwa Global Trade|नेक्सवा ग्लोबल ट्रेड के बारे में
+About AriVeya Global|आरिवेया ग्लोबल के बारे में
 Agricultural exports from India|भारत से कृषि उत्पादों का निर्यात
 Agricultural exports from Pune, India.|पुणे, भारत से कृषि उत्पादों का निर्यात।
 Ask about shipment documents|शिपमेंट दस्तावेज़ों के बारे में पूछें
@@ -31,7 +31,7 @@ Documents for your shipment|आपके शिपमेंट के दस्�
 Email|ईमेल
 Enquiry|पूछताछ
 Established|स्थापना
-Established in 2026, Nexwa Global Trade is a merchant exporter based in Pune, Maharashtra. We source fresh grapes, bananas, pomegranates, onions and turmeric powder through farms and suppliers in India.|नेक्सवा ग्लोबल ट्रेड की स्थापना 2026 में हुई। हम पुणे, महाराष्ट्र स्थित मर्चेंट निर्यातक हैं और भारत के खेतों व आपूर्तिकर्ताओं से ताज़े अंगूर, केले, अनार, प्याज़ और हल्दी पाउडर मँगाते हैं।
+Established in 2026, AriVeya Global is a merchant exporter based in Pune, Maharashtra. We source fresh grapes, bananas, pomegranates, onions and turmeric powder through farms and suppliers in India.|आरिवेया ग्लोबल की स्थापना 2026 में हुई। हम पुणे, महाराष्ट्र स्थित मर्चेंट निर्यातक हैं और भारत के खेतों व आपूर्तिकर्ताओं से ताज़े अंगूर, केले, अनार, प्याज़ और हल्दी पाउडर मँगाते हैं।
 Explore fresh fruit, onions and turmeric powder, then tell us what your market requires.|ताज़े फल, प्याज़ और हल्दी पाउडर देखें और अपनी बाज़ार की ज़रूरतें बताएँ।
 Explore our export catalogue|हमारी निर्यात उत्पाद सूची देखें
 Explore our export portfolio ↗|हमारे निर्यात उत्पाद देखें ↗
@@ -65,17 +65,17 @@ Home|होम
 How to place an order|ऑर्डर कैसे दें
 Indian produce for|भारतीय कृषि उत्पाद
 international buyers.|अंतरराष्ट्रीय खरीदारों के लिए।
-Learn about Nexwa ↗|नेक्सवा के बारे में जानें ↗
+Learn about AriVeya ↗|आरिवेया के बारे में जानें ↗
 MSME registration|एमएसएमई पंजीकरण
 Maharashtra Chamber of Commerce|महाराष्ट्र चैंबर ऑफ कॉमर्स
 Maturity at dispatch|भेजते समय पकाव
 Menu|मेन्यू
 Merchant exporter|मर्चेंट निर्यातक
-Nexwa Global Trade home|नेक्सवा ग्लोबल ट्रेड होम
-Nexwa Global Trade is a Pune-based merchant exporter of fresh fruit, onions and turmeric powder. We coordinate sourcing, packing and shipment arrangements for international buyers.|नेक्सवा ग्लोबल ट्रेड पुणे से ताज़े फल, प्याज़ और हल्दी पाउडर का निर्यात करता है। हम अंतरराष्ट्रीय खरीदारों के लिए खरीद, पैकिंग और शिपमेंट की व्यवस्था करते हैं।
-Nexwa Global Trade works with farms and suppliers across India to source fresh grapes, bananas, pomegranates, onions and turmeric powder for international buyers.|नेक्सवा ग्लोबल ट्रेड अंतरराष्ट्रीय खरीदारों के लिए भारत के खेतों और आपूर्तिकर्ताओं से ताज़े अंगूर, केले, अनार, प्याज़ और हल्दी पाउडर मँगाता है।
-Nexwa can discuss availability, export packing, documentation and freight for your order.|नेक्सवा आपके ऑर्डर की उपलब्धता, निर्यात पैकिंग, दस्तावेज़ और माल ढुलाई पर चर्चा कर सकता है।
-Nexwa export team|नेक्सवा निर्यात टीम
+AriVeya Global home|आरिवेया ग्लोबल होम
+AriVeya Global is a Pune-based merchant exporter of fresh fruit, onions and turmeric powder. We coordinate sourcing, packing and shipment arrangements for international buyers.|आरिवेया ग्लोबल पुणे से ताज़े फल, प्याज़ और हल्दी पाउडर का निर्यात करता है। हम अंतरराष्ट्रीय खरीदारों के लिए खरीद, पैकिंग और शिपमेंट की व्यवस्था करते हैं।
+AriVeya Global works with farms and suppliers across India to source fresh grapes, bananas, pomegranates, onions and turmeric powder for international buyers.|आरिवेया ग्लोबल अंतरराष्ट्रीय खरीदारों के लिए भारत के खेतों और आपूर्तिकर्ताओं से ताज़े अंगूर, केले, अनार, प्याज़ और हल्दी पाउडर मँगाता है।
+AriVeya can discuss availability, export packing, documentation and freight for your order.|आरिवेया आपके ऑर्डर की उपलब्धता, निर्यात पैकिंग, दस्तावेज़ और माल ढुलाई पर चर्चा कर सकता है।
+AriVeya export team|आरिवेया निर्यात टीम
 One point of contact for your export order|आपके निर्यात ऑर्डर के लिए एक ही संपर्क
 Onions|प्याज़
 Onions and turmeric powder for wholesale and food buyers.|थोक और खाद्य उत्पाद खरीदारों के लिए प्याज़ और हल्दी पाउडर।
@@ -116,12 +116,12 @@ Ready to discuss an order?|ऑर्डर पर चर्चा करना �
 Registrations and memberships|पंजीकरण और सदस्यताएँ
 Request a quote|मूल्य प्रस्ताव माँगें
 Request documentation|दस्तावेज़ माँगें
-Review the registrations Nexwa lists and request current documents for your order.|नेक्सवा के सूचीबद्ध पंजीकरण देखें और अपने ऑर्डर के लिए मौजूदा दस्तावेज़ माँगें।
+Review the registrations AriVeya lists and request current documents for your order.|आरिवेया के सूचीबद्ध पंजीकरण देखें और अपने ऑर्डर के लिए मौजूदा दस्तावेज़ माँगें।
 Select a product|उत्पाद चुनें
 Send an enquiry|पूछताछ भेजें
 Send export enquiry|निर्यात पूछताछ भेजें
 Send us the product, quantity and destination so we can discuss availability and next steps.|उत्पाद, मात्रा और गंतव्य बताएँ ताकि हम उपलब्धता और अगले कदमों पर चर्चा कर सकें।
-Share your order requirements with Nexwa’s export team in Pune.|पुणे में नेक्सवा की निर्यात टीम को अपने ऑर्डर की ज़रूरतें बताएँ।
+Share your order requirements with AriVeya’s export team in Pune.|पुणे में आरिवेया की निर्यात टीम को अपने ऑर्डर की ज़रूरतें बताएँ।
 Share your product specifications, order volume and destination so we can discuss the right arrangement.|सही व्यवस्था पर चर्चा के लिए उत्पाद विनिर्देश, ऑर्डर की मात्रा और गंतव्य बताएँ।
 Share your requirements|अपनी ज़रूरतें बताएँ
 Ship worldwide.|दुनिया भर में भेजें।
@@ -135,7 +135,7 @@ Target specification and mesh size|वांछित विनिर्दे�
 Tell us the product, quantity, destination and target delivery date.|उत्पाद, मात्रा, गंतव्य और अपेक्षित डिलीवरी की तारीख बताएँ।
 Tell us which documents your buyer or destination requires. We can discuss the invoice, packing list, freight documents and any product-specific paperwork needed for your order.|बताएँ कि आपके खरीदार या गंतव्य को कौन से दस्तावेज़ चाहिए। हम इनवॉइस, पैकिंग सूची, माल ढुलाई के दस्तावेज़ और उत्पाद से जुड़े कागज़ों पर चर्चा कर सकते हैं।
 Testing or documentation needs|परीक्षण या दस्तावेज़ों की ज़रूरतें
-The original Nexwa website lists these registrations and memberships. Contact Nexwa for current documents or verification for a shipment.|नेक्सवा की मूल वेबसाइट पर ये पंजीकरण और सदस्यताएँ सूचीबद्ध हैं। मौजूदा दस्तावेज़ या शिपमेंट के सत्यापन के लिए नेक्सवा से संपर्क करें।
+The original AriVeya website lists these registrations and memberships. Contact AriVeya for current documents or verification for a shipment.|आरिवेया की मूल वेबसाइट पर ये पंजीकरण और सदस्यताएँ सूचीबद्ध हैं। मौजूदा दस्तावेज़ या शिपमेंट के सत्यापन के लिए आरिवेया से संपर्क करें।
 Trade documentation|व्यापार दस्तावेज़
 Trade enquiry|व्यापार पूछताछ
 Turmeric powder|हल्दी पाउडर
@@ -162,7 +162,7 @@ Whole onions.|साबुत प्याज़।
 Whole onions. Include your preferred grade, size range and bag or carton weight.|साबुत प्याज़। पसंदीदा ग्रेड, आकार की सीमा और बैग या कार्टन का वजन बताएँ।
 Whole pomegranates for fresh produce buyers, foodservice and juice processors.|ताज़े फल खरीदारों, खाद्य सेवा और जूस निर्माताओं के लिए साबुत अनार।
 Whole pomegranates. Specify your preferred size range and packing requirements.|साबुत अनार। पसंदीदा आकार और पैकिंग की ज़रूरतें बताएँ।
-Why work with Nexwa|नेक्सवा के साथ क्यों काम करें
+Why work with AriVeya|आरिवेया के साथ क्यों काम करें
 Your contact details|आपका संपर्क विवरण
 Field to Freight|फ़ील्ड टू फ़्रेट
 Harvest Editorial|हार्वेस्ट एडिटोरियल
@@ -193,7 +193,7 @@ Read more about onions|प्याज़ के बारे में और �
 Read more about pomegranates|अनार के बारे में और पढ़ें
 Read more about turmeric powder|हल्दी पाउडर के बारे में और पढ़ें
 Whole and cut pomegranates|साबुत और कटे अनार
-Whole and cut pomegranates from Nexwa’s export portfolio|नेक्सवा की निर्यात सूची के साबुत और कटे अनार
+Whole and cut pomegranates from AriVeya’s export portfolio|आरिवेया की निर्यात सूची के साबुत और कटे अनार
 Whole onions|साबुत प्याज़
 Your full name|आपका पूरा नाम
 Trade Desk|ट्रेड डेस्क

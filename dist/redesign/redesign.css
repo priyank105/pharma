@@ -37,7 +37,7 @@ h1 em,h2 em{font-style:italic;color:var(--clay)}
 .top{position:sticky;top:0;z-index:30;background:#f4eee2e6;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top-row{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:76px}
 .brand{display:inline-flex;align-items:center;gap:10px;font:600 1.45rem/1 var(--display)}
-.brand img{width:44px;height:42px;object-fit:contain}
+.brand img{width:80px;height:43px;object-fit:contain}
 .brand small{display:block;margin-top:4px;font:700 .6rem/1 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
 #navigation{display:flex;align-items:center;gap:28px;font-size:.92rem;font-weight:500}
 #navigation a:not(.pill):hover{color:var(--clay)}
