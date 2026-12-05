@@ -3,41 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Send AriVeya your product specifications, estimated volume and destination so the team can discuss availability and next steps.">
-<meta name="theme-color" content="#0b2139">
+<meta name="description" content="Send AriVeya Global your product, quantity, destination and packaging requirements for a quotation.">
+<meta name="theme-color" content="#0c3a24">
 <title>Enquiry | AriVeya Global</title>
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="corporate.css">
 <script src="site.js" defer></script>
 <script src="corporate-motion.js" defer></script>
 </head>
-<body class="corporate enquiry-desk">
+<body class="corporate">
 <a class="skip" href="#main">Skip to content</a>
 <header class="header">
- <div class="contact-bar"><div class="wrap"><span>Pune, Maharashtra, India</span><a href="mailto:info@ariveyaglobal.in">info@ariveyaglobal.in</a><a href="tel:+919373585357">+91 93735 85357</a></div></div>
+ <div class="contact-bar"><div class="wrap"><span>Lalitpur, India · Quality Without Borders</span><a href="mailto:info@ariveyaglobal.com">info@ariveyaglobal.com</a><a href="tel:+919004909849">+91 90049 09849</a></div></div>
  <div class="wrap nav">
   <a class="brand" href="index.html" aria-label="AriVeya Global home"><img src="logo.png" alt=""><span>ARIVEYA<small>GLOBAL</small></span></a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
-  <nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="certificates.html">Certificates</a><a href="enquiry.html" class="button dark" aria-current="page">Enquiry</a></nav>
+  <nav id="navigation" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="quality.html">Quality</a><a href="services.html">Export Services</a><a href="markets.html">Markets</a><a href="enquiry.html" class="button dark" aria-current="page">Enquiry</a></nav>
  </div>
 </header>
 <main id="main">
  <section class="enquiry-section"><div class="wrap section enquiry-layout">
-   <div class="desk-intro"><p class="eyebrow"><span class="dot"></span> Trade enquiry</p><h1>Plan your next shipment</h1><p>Share your order requirements with AriVeya’s export team in Pune.</p></div>
+   <div class="desk-intro"><p class="eyebrow"><span class="dot"></span> Send us your inquiry</p><h1>Tell us what you need</h1><p>Our team will respond promptly with suitable product options, quotations, and shipment details.</p></div>
    <form id="quote" class="enquiry-form" aria-labelledby="quote-title" aria-describedby="quote-help">
-    <h2 id="quote-title">Request a quote</h2>
+    <h2 id="quote-title">Request a quotation</h2>
     <p class="enquiry-required">Fields marked * are required.</p>
     <fieldset>
-     <legend>Order requirements</legend>
+     <legend>Your requirement</legend>
     <div class="fields">
-     <label><span>Product interest <span aria-hidden="true">*</span></span><select name="product" required><option value="" selected disabled>Select a product</option><option>Grapes</option><option>Bananas</option><option>Pomegranates</option><option>Onions</option><option>Turmeric powder</option><option>Other</option></select></label>
-     <label><span>Destination <span aria-hidden="true">*</span></span><input name="destination" placeholder="Country or port" maxlength="120" required></label>
+     <label><span>Product requirement <span aria-hidden="true">*</span></span><select name="product" required><option value="" selected disabled>Select a product</option><option>Turmeric</option><option>Basmati rice</option><option>Cumin seeds</option><option>Dried red chillies</option><option>Dehydrated onion</option><option>Moringa powder</option><option>Other</option></select></label>
+     <label><span>Quantity requirement <span aria-hidden="true">*</span></span><input name="quantity" placeholder="e.g. 1 x 20ft container, 5 MT" maxlength="120" required></label>
     </div>
-    <label><span>Order details <span aria-hidden="true">*</span></span><textarea name="details" rows="5" maxlength="1500" placeholder="Quantity, preferred packing and target shipment date" required></textarea></label>
+    <div class="fields">
+     <label><span>Destination country <span aria-hidden="true">*</span></span><input name="destination" placeholder="Country or port" maxlength="120" required></label>
+     <label><span>Packaging preference <small>Optional</small></span><select name="packaging"><option value="">No preference yet</option><option>Retail Packaging</option><option>Bulk Packaging</option><option>Industrial Packaging</option><option>Private Label Packaging</option><option>Customized Export Packaging</option></select></label>
+    </div>
+    <label><span>Product specifications <small>Optional</small></span><textarea name="details" rows="4" maxlength="1500" placeholder="Grade, variety, mesh size, moisture, certificates required, target shipment date"></textarea></label>
     </fieldset>
     <fieldset>
      <legend>Your contact details</legend>
@@ -52,25 +56,25 @@
     </fieldset>
     <div class="enquiry-actions">
      <button class="button dark" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
-     <a class="button enquiry-whatsapp" href="https://wa.me/919373585357">Use WhatsApp instead</a>
+     <a class="button enquiry-whatsapp" href="https://wa.me/919004909849">Use WhatsApp instead</a>
     </div>
     <p id="quote-help" class="enquiry-help">Opens a draft in your email app for you to review and send.</p>
    </form>
    <aside class="desk-contact" aria-label="Contact details">
-    <p class="eyebrow">AriVeya export team</p>
-    <h2>Contact us directly</h2>
-    <address><a href="mailto:info@ariveyaglobal.in">info@ariveyaglobal.in</a><a href="tel:+919373585357">+91 93735 85357</a><span>Pune, Maharashtra, India</span></address>
+    <p class="eyebrow">Contact us</p>
+    <h2>AriVeya Global</h2>
+    <address><span class="label">Email</span><a href="mailto:info@ariveyaglobal.com">info@ariveyaglobal.com</a><a href="mailto:ariveyaglobal@gmail.com">ariveyaglobal@gmail.com</a><span class="label">Phone</span><a href="tel:+919004909849">+91 90049 09849</a><span class="label">Website</span><a href="https://www.ariveyaglobal.com">www.ariveyaglobal.com</a><span class="label">Location</span><span>Lalitpur, India</span></address>
    </aside>
  </div></section>
 </main>
 <footer class="site-footer">
  <div class="wrap footer-grid">
-  <div class="footer-brand"><a class="brand" href="index.html" aria-label="AriVeya Global home"><img src="logo.png" alt=""><span>ARIVEYA<small>GLOBAL</small></span></a><p>Merchant exporter of fresh produce and turmeric powder from Pune, India.</p></div>
-  <nav aria-label="Footer navigation"><strong>Company</strong><a href="about.html">About</a><a href="products.html">Products</a><a href="certificates.html">Certificates</a><a href="enquiry.html">Enquiry</a></nav>
-  <nav aria-label="Products"><strong>Products</strong><a href="grapes.html">Grapes</a><a href="banana.html">Bananas</a><a href="pomegranate.html">Pomegranates</a><a href="onion.html">Onions</a><a href="turmericpowder.html">Turmeric powder</a></nav>
-  <address><strong>Contact</strong><a href="mailto:info@ariveyaglobal.in">info@ariveyaglobal.in</a><a href="tel:+919373585357">+91 93735 85357</a><a href="https://wa.me/919373585357">WhatsApp</a><span>Pune, Maharashtra, India</span></address>
+  <div class="footer-brand"><a class="brand" href="index.html" aria-label="AriVeya Global home"><img src="logo.png" alt=""><span>ARIVEYA<small>GLOBAL</small></span></a><p>Delivering Quality Beyond Borders. Building Partnerships Beyond Business.</p></div>
+  <nav aria-label="Footer navigation"><strong>Company</strong><a href="about.html">About</a><a href="quality.html">Quality assurance</a><a href="services.html">Export services</a><a href="markets.html">Global markets</a><a href="enquiry.html">Enquiry</a></nav>
+  <nav aria-label="Products"><strong>Products</strong><a href="turmeric.html">Golden Harvest Turmeric</a><a href="basmati-rice.html">Indian Basmati Rice</a><a href="cumin-seeds.html">Aroma Gold Cumin Seeds</a><a href="red-chilli.html">Premium Dried Red Chillies</a><a href="dehydrated-onion.html">Pure Fresh Dehydrated Onion</a><a href="moringa-powder.html">Organic Green Moringa</a></nav>
+  <address><strong>Contact</strong><a href="mailto:info@ariveyaglobal.com">info@ariveyaglobal.com</a><a href="mailto:ariveyaglobal@gmail.com">ariveyaglobal@gmail.com</a><a href="tel:+919004909849">+91 90049 09849</a><a href="https://wa.me/919004909849">WhatsApp</a><span>Lalitpur, India</span></address>
  </div>
- <div class="wrap footer"><span>© 2026 AriVeya Global</span><a href="#">Back to top ↑</a></div>
+ <div class="wrap footer"><span>© 2026 AriVeya Global · Import • Export • Trade</span><a href="#">Back to top ↑</a></div>
 </footer>
 </body>
 </html>

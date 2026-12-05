@@ -13,7 +13,7 @@ navigation.addEventListener('click', (event) => {
 
 document.querySelectorAll('[data-product]').forEach((link) => {
   link.addEventListener('click', () => {
-    quote.elements.product.value = link.dataset.product;
+    if (quote) quote.elements.product.value = link.dataset.product;
   });
 });
 
@@ -40,13 +40,15 @@ if (quote) {
       'Hello AriVeya Global,',
       '',
       ...buyerDetails,
-      'Product: ' + values.get('product'),
-      'Destination: ' + values.get('destination'),
-      'Order details: ' + values.get('details'),
+      'Product requirement: ' + values.get('product'),
+      'Quantity requirement: ' + values.get('quantity'),
+      'Destination country: ' + values.get('destination'),
+      'Packaging preference: ' + (values.get('packaging') || 'No preference yet'),
+      'Product specifications: ' + (values.get('details') || '-'),
       '',
-      'Please share availability and pricing.'
+      'Please share product options, quotation and shipment details.'
     ].join('\n'));
 
-    window.location.href = 'mailto:info@ariveyaglobal.in?subject=' + subject + '&body=' + body;
+    window.location.href = 'mailto:info@ariveyaglobal.com?subject=' + subject + '&body=' + body;
   });
 }
