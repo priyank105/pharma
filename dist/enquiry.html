@@ -28,7 +28,7 @@
 <main id="main">
  <section class="enquiry-section"><div class="wrap section enquiry-layout">
    <div class="desk-intro"><p class="eyebrow"><span class="dot"></span> Send us your inquiry</p><h1>Tell us what you need</h1><p>Our team will respond promptly with suitable product options, quotations, and shipment details.</p></div>
-   <form id="quote" class="enquiry-form" aria-labelledby="quote-title" aria-describedby="quote-help">
+   <form id="quote" class="enquiry-form" data-endpoint="https://script.google.com/macros/s/AKfycbzTCZ-L0o6E4oG2bwrrpJPAeW3uyvo5U6ndK_h8bsSJooeqvpW6tYJcgtJyTBN1rRz_OQ/exec" aria-labelledby="quote-title" aria-describedby="quote-help">
     <h2 id="quote-title">Request a quotation</h2>
     <p class="enquiry-required">Fields marked * are required.</p>
     <fieldset>
@@ -54,6 +54,8 @@
      <label><span>Company <small>Optional</small></span><input name="company" autocomplete="organization" placeholder="Company name" maxlength="120"></label>
     </div>
     </fieldset>
+    <label class="hp" aria-hidden="true">Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label>
+    <p class="enquiry-status" role="status" aria-live="polite" hidden></p>
     <div class="enquiry-actions">
      <button class="button dark" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
      <a class="button enquiry-whatsapp" href="https://wa.me/919004909849">Use WhatsApp instead</a>

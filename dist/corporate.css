@@ -438,3 +438,10 @@
 .bn-products .section-link{margin-top:clamp(28px,3.5vw,40px)}
 @media(max-width:1100px){.bn-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.bn-cards{grid-template-columns:1fr;gap:16px}.bn-cards img{aspect-ratio:1.8}.bn-cards strong{font-size:1.12rem}}
+
+/* Enquiry form: send status + honeypot */
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.enquiry-status{margin:0 0 16px;padding:14px 16px;border-radius:10px;font-size:.95rem;line-height:1.5}
+.enquiry-status.success{background:#eaf5ec;border:1px solid #a9d2b2;color:#14532d}
+.enquiry-status.error{background:#fdf1ec;border:1px solid #efc2ae;color:#7a2e12}
+.enquiry-form button[disabled]{opacity:.7;cursor:progress}
