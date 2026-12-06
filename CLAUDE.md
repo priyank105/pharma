@@ -1,0 +1,49 @@
+# CLAUDE.md
+
+Working notes for this repo. See README.md for the overview.
+
+## Basics
+
+- Static site, no build step. Edit files in `dist/` directly; that folder is exactly what gets deployed.
+- Preview: `python3 preview.py` → http://127.0.0.1:8765/
+- Deploy: push to `main`; `.github/workflows/pages.yml` publishes `dist/` to https://priyank105.github.io/pharma/, which redirects to the custom domain https://ariveyaglobal.in/. The repo is **public**. If a deploy fails with "No artifacts named github-pages", it's a transient GitHub error: `gh run rerun <id>`.
+- Git remote uses the `priyank105` GitHub account. `gh` on this machine has several accounts logged in; if push fails with "Repository not found", run `gh auth switch -u priyank105`.
+
+## Conventions
+
+- Corporate pages use `<body class="corporate">` and load `style.css` → `corporate.css` → `site.js` → `corporate-motion.js`, in that order.
+- `corporate.css` is also loaded by `trade-desk/` pages, so changes there affect both. The `/* ---- Polish (Nov 2026) ---- */` section at the end of the file holds the latest additions (sticky header, trust strip, product cards, footer).
+- The header, footer and nav markup is copied into every page (no templating). Change all corporate pages together; a small Python script with `re.sub` over `dist/*.html` is the practical way.
+- Sample designs (`redesign/`, `export-hub/`) are self-contained: their own CSS, and assets referenced with `../`.
+- Content must stay factual and follow the business's content document (product names, features, markets, contact). Don't invent certifications, volumes, clients or destinations. The old Nexwa registrations (MSME, GST, APEDA, IEC, Maharashtra Chamber) were removed from the main site in Dec 2026 because the new content doesn't list them; only re-add them if the business confirms they apply to AriVeya.
+- The main corporate pages were generated in Dec 2026 by a one-off Python script (not kept in the repo). Edit the HTML directly now.
+
+## Gotchas
+
+- Enquiry emails: the form in `enquiry.html` posts to a Google Apps Script web app set in its `data-endpoint` attribute (`apps-script/enquiry.gs`, setup in `apps-script/README.md`). With no endpoint, `site.js` falls back to a `mailto:` draft. Keep the request `application/x-www-form-urlencoded`: Apps Script can't answer a CORS preflight, so JSON bodies would fail.
+
+- Contact email is `info@ariveyaglobal.in` and the website `www.ariveyaglobal.in` (not `.com`). The footer has no WhatsApp link; its contact lines use `.ft-i ft-pin|ft-mail|ft-phone` classes for the gold CSS-mask icons.
+- Back to top: the footer's `.to-top` link is `position:fixed` bottom-right and `site.js` adds `.show` after 300px of scroll. In headless test captures, dispatch a `scroll` event manually and disable transitions, or it stays invisible.
+- CSS multi-background gotcha: a plain colour is only valid in the last layer. For gradient borders use `background:linear-gradient(#fff,#fff) padding-box, linear-gradient(...) border-box` (as on `.bn-cards a` and `.value-icon`), not `#fff padding-box, ...`, or the whole declaration is dropped.
+- Home product cards (`.bn-cards`) use the official product names and sentence-case taglines with US spelling (color, flavor), matching the content document and the rest of the site.
+- `site.js` assumes `.menu` and `#navigation` exist on every page; without them it throws and the form handler never attaches.
+- The `?product=` preselect in `site.js` reads `quote.elements.product.options`, so it only works with a `<select name="product">`. `export-hub/` uses radio buttons and must not be linked with `?product=`.
+- The home hero is the business's banner artwork with its baked-in text removed: `../logo/banner-background.swift` blurs and hazes each text area of the banner (`~/Downloads/pharma-docs`) into `banner-bg.jpg` / `banner-bg@2x.jpg`, and the page lays real HTML text over those spots (`.bn-head`, `.bn-lede`, `.bn-goodness`, `.bn-script`, `.bn-hull`, `.bn-tag`). Positions are % of the 1280×446 image and sizes are `cqw`, so the overlay scales with the image; under 900px the text drops out of the image into normal flow. If you change a patch rectangle in the Swift script, re-check the matching overlay. The full logo (`logo-full.png`, `.bn-logo`) sits in the hero's left side as in the artwork; on phones (≤900px) it is shown centred above the headline instead. To avoid showing the logo twice, `corporate-motion.js` adds `body.hero-visible` while that hero logo is below the header, and CSS hides the header logo then (desktop and phones). The toggle runs directly in the scroll handler, not via requestAnimationFrame, which headless test captures don't run. Also, the banner's "Mumbai, India" is not used; the site says Lalitpur, per the content doc. Flags in `flags/` are cropped from the same banner.
+- Logos: `logo-full.png` (full lockup) and `logo.png` (symbol only, used in header, footer and favicon) come from the business's logo JPEG via `../logo/logo-from-jpeg.swift`, which keys the white background out to transparency. `logo-full.svg` is an older vector redraw (`../logo/make_logo.py`) and is no longer used by any page.
+- The old fruit images (`grapes-1.jpg`, `pomogranate-1.jpg`, etc.) are kept only because the sample designs still use them.
+- `language.js`, `google-languages.js` and `language.css` aren't referenced by any page yet.
+- The `/api/translate` endpoint exists only in `preview.py`; it won't work on GitHub Pages.
+
+## Checking visual changes
+
+Headless Chrome screenshots work well:
+
+```bash
+C="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+"$C" --headless=new --hide-scrollbars --virtual-time-budget=4000 \
+  --window-size=1440,3000 --screenshot=out.png http://127.0.0.1:8765/index.html
+```
+
+- `--virtual-time-budget` lets entrance animations finish; without it, sections look faded.
+- Headless Chrome won't render narrower than about 500px. For a 390px mobile check, load the page in a 390px-wide `<iframe>` inside a temporary wrapper page, and delete the wrapper afterwards.
+- `loading="lazy"` images sometimes show blank in captures; that's a capture timing issue, not a bug.

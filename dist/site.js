@@ -116,3 +116,15 @@ if (quote) {
     }
   });
 }
+
+// Back to top: fixed button, shown after scrolling 300px; scrolls smoothly to the top.
+const toTop = document.querySelector('.to-top');
+if (toTop) {
+  const updateToTop = () => toTop.classList.toggle('show', window.scrollY > 300);
+  window.addEventListener('scroll', updateToTop, { passive: true });
+  updateToTop();
+  toTop.addEventListener('click', (event) => {
+    event.preventDefault();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+}

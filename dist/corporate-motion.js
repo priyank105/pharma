@@ -18,8 +18,14 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
 // Home page: the banner shows the full logo, so hide the header logo until the banner scrolls away.
 const bannerHero = document.querySelector('.bn-full');
 if (bannerHero) {
+  // Hide the header logo while the hero's own full logo is on screen, so it never shows twice.
+  const heroLogo = bannerHero.querySelector('.bn-logo');
+  const header = document.querySelector('.header');
   const update = () => {
-    document.body.classList.toggle('hero-visible', bannerHero.getBoundingClientRect().bottom > 140);
+    const logoShown = heroLogo && heroLogo.offsetParent !== null;
+    const edge = (logoShown ? heroLogo : bannerHero).getBoundingClientRect().bottom;
+    const headerBottom = header ? header.getBoundingClientRect().bottom : 140;
+    document.body.classList.toggle('hero-visible', edge > headerBottom);
   };
   window.addEventListener('scroll', update, { passive: true });
   window.addEventListener('resize', update);

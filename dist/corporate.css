@@ -445,3 +445,57 @@
 .enquiry-status.success{background:#eaf5ec;border:1px solid #a9d2b2;color:#14532d}
 .enquiry-status.error{background:#fdf1ec;border:1px solid #efc2ae;color:#7a2e12}
 .enquiry-form button[disabled]{opacity:.7;cursor:progress}
+
+/* Footer icons (gold pin / envelope / phone; chevrons before links) */
+.ft-i{display:inline-flex;align-items:center;gap:10px}
+.ft-i::before{content:"";flex:none;width:16px;height:16px;background:var(--gold);-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+.ft-pin{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z'/%3E%3C/svg%3E")}
+.ft-mail{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.3V17h16V7.3l-8 5.6-8-5.6zM5.4 7 12 11.6 18.6 7H5.4z'/%3E%3C/svg%3E")}
+.ft-phone{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z'/%3E%3C/svg%3E")}
+.footer-grid nav a{display:inline-flex;align-items:center;gap:8px;transition:color .2s,transform .2s}
+.footer-grid nav a::before{content:"";flex:none;width:7px;height:7px;border:solid var(--gold);border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:2px}
+.footer-grid nav a:hover{transform:translateX(3px)}
+.footer-grid address{gap:11px}
+.site-footer .to-top{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid #e3b74a80;color:var(--gold);text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.site-footer .to-top:hover{background:var(--gold);color:var(--deep);transform:translateY(-3px)}
+/* Back to top: fixed bottom-right, shown after scrolling */
+.site-footer .to-top{position:fixed;right:24px;bottom:24px;z-index:60;width:46px;height:46px;border:0;background:var(--gold);color:var(--deep);box-shadow:0 8px 22px #0c3a2440;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .35s,visibility .35s,transform .35s,background .2s}
+.site-footer .to-top.show{opacity:1;visibility:visible;transform:none}
+.site-footer .to-top:hover{background:var(--green);color:#fff;transform:translateY(-3px)}
+@media(max-width:520px){.site-footer .to-top{right:16px;bottom:16px;width:42px;height:42px}}
+
+/* Home product cards: readable title-case names (match the Products page) */
+.bn-cards strong{font:700 1.12rem/1.3 "DM Sans",system-ui,sans-serif;letter-spacing:0;text-transform:none;color:#14241b}
+.bn-sub{font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+@media(max-width:560px){
+ .bn-products .bn-rule-title{letter-spacing:.14em!important;font-size:1.1rem!important}
+ .bn-products-intro{font-size:.97rem}
+ .bn-cards strong{font-size:1.1rem;margin:18px 20px 4px}
+ .bn-sub,.bn-line{margin-inline:20px}
+ .bn-more{margin:14px 20px 20px}
+}
+/* Value strip: spacing between rows when it wraps (tablet / phone) */
+@media(max-width:1050px){.value-strip ul{row-gap:18px;column-gap:12px;padding-block:22px}.value-strip li{min-height:46px}}
+@media(max-width:760px){.value-strip ul{row-gap:16px;padding-inline:4px}}
+/* Value icons: metallic gold ring like the logo */
+.value-icon{border:3px solid transparent;background:radial-gradient(circle at 35% 30%,#2f7a3c,#0f4a22 70%) padding-box,linear-gradient(145deg,#fff1b8 0%,#e8b93e 28%,#b07d12 52%,#f6d77a 74%,#9a6a0c 100%) border-box;box-shadow:0 0 0 1px #c9a13b66,0 4px 12px #b07d1240,inset 0 0 0 1px #0c3a2480}
+/* Product cards: centred text like the banner cards; balanced line breaks */
+.bn-cards a{text-align:center;align-items:stretch}
+.bn-cards strong,.bn-sub,.bn-line{text-wrap:balance}
+.bn-more{justify-content:center;align-self:stretch}
+/* "A Healthier Tomorrow — Together": full width once the markets row stacks */
+@media(max-width:1100px){.bn-healthier{justify-self:stretch;text-align:center;padding:18px 24px;font-size:1.3rem;border-radius:32px 0 32px 0}.bn-healthier span{display:inline}}
+@media(max-width:520px){.bn-healthier{font-size:1.15rem}.bn-healthier span{display:block}}
+@media(max-width:1100px){.bn-healthier span{margin-left:.3em}}
+@media(max-width:520px){.bn-healthier span{margin-left:0}}
+/* Keep "A Healthier Tomorrow — Together" on one line on phones */
+@media(max-width:520px){.bn-healthier{white-space:nowrap;font-size:clamp(.92rem,4.6vw,1.15rem);padding:16px 12px}.bn-healthier span{display:inline;margin-left:.3em}}
+/* Product cards: metallic gold border like the logo and value icons */
+.bn-cards a{border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(145deg,#f6d77a 0%,#c9971f 30%,#f3d27a 55%,#a8760f 80%,#e8b93e 100%) border-box;box-shadow:0 6px 18px #b07d1222;transition:box-shadow .25s,transform .25s}
+.bn-cards a:hover{box-shadow:0 12px 28px #b07d1240;transform:translateY(-3px)}
+.bn-more{border-top-color:#ead9a6}
+/* Phones: show the full logo at the top of the hero, as on desktop */
+@media(max-width:900px){
+ .bn-logo{display:block;position:static;order:0;width:min(230px,60vw);height:auto;margin:14px auto 4px}
+ .hero-visible .header .nav .brand{opacity:0;visibility:hidden}
+}
