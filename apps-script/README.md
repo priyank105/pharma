@@ -1,7 +1,7 @@
 # Enquiry emails (Google Apps Script)
 
 The website is static (GitHub Pages), so it can't send email by itself. The enquiry form posts to a
-small Google Apps Script web app (`enquiry.gs`), which emails the enquiry to `info@ariveyaglobal.com`
+small Google Apps Script web app (`enquiry.gs`), which emails the enquiry to `info@ariveyaglobal.in`
 from the Google account that deploys it. No passwords are stored anywhere.
 
 Until the web app URL is added to the form, the form keeps its old behaviour (opens an email draft).
@@ -18,7 +18,7 @@ Until the web app URL is added to the form, the form keeps its old behaviour (op
    - Google asks for permission: **Review permissions** → choose the account → **Advanced** →
      **Go to AriVeya enquiry mailer (unsafe)** → **Allow**. ("Unsafe" only means Google hasn't reviewed
      your own private script.)
-   - A test email should arrive at info@ariveyaglobal.com.
+   - A test email should arrive at info@ariveyaglobal.in.
 5. **Deploy → New deployment** → gear icon → **Web app**:
    - Description: `website form`
    - Execute as: **Me**

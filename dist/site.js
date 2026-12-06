@@ -46,7 +46,7 @@ if (quote) {
       '',
       'Please share product options, quotation and shipment details.'
     ].join('\n'));
-    window.location.href = 'mailto:info@ariveyaglobal.com?subject=' + subject + '&body=' + body;
+    window.location.href = 'mailto:info@ariveyaglobal.in?subject=' + subject + '&body=' + body;
   };
 
   // The enquiry is emailed by a Google Apps Script web app (see apps-script/README.md).
@@ -108,7 +108,7 @@ if (quote) {
         throw new Error(result.error || 'send failed');
       }
     } catch (error) {
-      showStatus('error', 'Sorry, we could not send your enquiry automatically. An email draft with your details is opening instead, or write to info@ariveyaglobal.com.');
+      showStatus('error', 'Sorry, we could not send your enquiry automatically. An email draft with your details is opening instead, or write to info@ariveyaglobal.in.');
       openEmailDraft(values);
     } finally {
       submit.disabled = false;
