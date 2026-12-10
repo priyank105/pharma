@@ -499,3 +499,34 @@
  .bn-logo{display:block;position:static;order:0;width:min(230px,60vw);height:auto;margin:14px auto 4px}
  .hero-visible .header .nav .brand{opacity:0;visibility:hidden}
 }
+
+/* ---- Mobile fixes (Dec 2026) ---- */
+@media(max-width:760px){
+ /* Menu: full-width panel with large tap targets */
+ .corporate .nav nav{left:-20px;right:-20px;gap:0;padding:8px 20px 20px;font-size:1rem;border-top:1px solid var(--edge);box-shadow:0 14px 26px #0c3a2426;max-height:calc(100dvh - 110px);overflow-y:auto}
+ .corporate .nav nav a:not(.button){padding:13px 2px;border-bottom:1px solid var(--edge)}
+ .corporate .nav nav .button{margin-top:16px;padding:.95rem 1.25rem}
+ /* Value strip: odd last item centred across both columns */
+ .value-strip li:last-child:nth-child(odd){grid-column:1/-1;justify-content:center}
+}
+@media(max-width:520px){
+ /* Contact band: tagline on its own line instead of an orphaned word */
+ .bn-contact-brand{display:block;flex-basis:100%;line-height:1.7;letter-spacing:.18em}
+ .bn-contact-brand i{display:block;height:0;overflow:hidden}
+}
+/* Hero buttons may wrap on phones; with nowrap they forced a 304px minimum page width */
+@media(max-width:900px){.bn-head .hero-buttons{flex-wrap:wrap}}
+/* Value strip: columns may shrink (1fr kept a ~304px minimum width); one column on very narrow phones */
+@media(max-width:760px){.value-strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}.value-strip li{min-width:0}}
+@media(max-width:340px){.value-strip ul{grid-template-columns:1fr;justify-items:start;padding-inline:12px}.value-strip li:last-child:nth-child(odd){justify-content:flex-start}}
+
+/* Brand name always written "AriVeya" (never all caps) */
+.corporate .brand span{letter-spacing:.02em}
+.corporate .brand small{letter-spacing:.3em}
+.nm{text-transform:none;letter-spacing:.03em}
+.bn-contact-brand .nm{letter-spacing:.06em;font-size:1.1em}
+/* Header: brand + Menu fit on 280px phones (they forced a ~302px page width) */
+.corporate .nav{min-width:0}
+.corporate .nav .brand{min-width:0}
+@media(max-width:360px){.corporate .header .brand img{width:62px;height:38px}.corporate .header .brand{font-size:1.15rem;gap:6px}.menu{padding:7px 10px}}
+@media(max-width:300px){.bn-healthier{white-space:normal}.bn-markets-grid .bn-flags{gap:10px 8px}}
