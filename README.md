@@ -8,12 +8,7 @@ Plain HTML, CSS and JavaScript — no framework, no build step. Everything that 
 
 Deployed with GitHub Pages on every push to `main`.
 
-| Design | URL |
-|---|---|
-| Corporate (main site, all pages) | https://ariveyaglobal.in/ (custom domain; https://priyank105.github.io/pharma/ redirects there) |
-| Sample: warm editorial | https://priyank105.github.io/pharma/redesign/ |
-| Sample: dark modern | https://priyank105.github.io/pharma/export-hub/ |
-| Trade Desk variant (all pages) | https://priyank105.github.io/pharma/trade-desk/ |
+https://ariveyaglobal.in/ (custom domain; https://priyank105.github.io/pharma/ redirects there).
 
 ## Run locally
 
@@ -22,13 +17,13 @@ python3 preview.py
 # → http://127.0.0.1:8765/
 ```
 
-`preview.py` serves `dist/` and adds one endpoint, `POST /api/translate`, which proxies Google Cloud Translation. It only works when `GOOGLE_TRANSLATE_API_KEY` is set, and only on the local server — GitHub Pages is static.
+`preview.py` serves `dist/` with caching turned off, so edits show on refresh.
 
 ## Project structure
 
 ```
 nexwa/
-├── preview.py                 # local server + translation proxy
+├── preview.py                 # local preview server
 ├── .github/workflows/pages.yml  # deploys dist/ to GitHub Pages
 ├── .openai/hosting.json       # alternative hosting config (serves dist/)
 ├── apps-script/               # Google Apps Script that emails enquiries (enquiry.gs, appsscript.json, setup README)
@@ -37,32 +32,18 @@ nexwa/
     ├── about, products, quality, services, markets, enquiry .html
     ├── turmeric / basmati-rice / cumin-seeds / red-chilli / dehydrated-onion / moringa-powder .html
     ├── style.css              # base styles (all pages)
-    ├── corporate.css          # corporate theme (main pages + trade-desk)
+    ├── corporate.css          # corporate theme
     ├── site.js                # mobile menu, enquiry form sending, back-to-top button
     ├── corporate-motion.js    # scroll reveal animations, header-logo toggle on the home banner
     ├── banner-bg.jpg, banner-bg@2x.jpg   # home banner artwork with its text removed
     ├── logo-full.png, logo.png           # full logo lockup, symbol-only logo
     ├── flags/                 # market flags (home page)
-    ├── *.jpg                  # product photos
-    │
-    ├── redesign/              # sample 2: warm editorial home page
-    ├── export-hub/            # sample 3: dark modern home page
-    ├── trade-desk/            # full-site variant (extra trade-desk.css)
-    ├── enquiry-brief/-desk/-studio.html   # enquiry page variants
-    ├── harvest/trade.html (concepts.css), field/market.html (directions.css)  # early home concepts
-    └── language.js, google-languages.js, language.css   # translation — not wired into any page yet
+    └── *.jpg                  # product photos, freight.jpg (services page)
 ```
 
-## Designs
+## Design
 
-| Design | Where | Style |
-|---|---|---|
-| **Corporate** | `dist/*.html` | Green and gold (from the logo), Playfair Display headings + DM Sans, card catalogue, full footer, sticky header |
-| **Warm editorial** | `dist/redesign/` | Cream, turmeric and terracotta, Fraunces serif, numbered product list, photo mosaic hero |
-| **Dark modern** | `dist/export-hub/` | Near-black with lime accent, Bricolage Grotesque + mono labels, bento product grid, order-flow card |
-| Trade Desk | `dist/trade-desk/` | Green and cream variant of corporate, split hero |
-
-The samples and Trade Desk still show the old fruit catalogue (grapes, bananas, pomegranates) and link to product/certificate pages that no longer exist in the main site.
+Green and gold (from the logo), Playfair Display headings with DM Sans body text, card catalogue, sticky header and full footer. Built mobile-first to fit screens down to 280px wide.
 
 ## Enquiry form
 
