@@ -10,6 +10,13 @@
 // Where enquiries are delivered.
 const TO = 'info@ariveyaglobal.in';
 
+// A copy of every enquiry also goes here, so nothing is lost if the main mailbox's
+// spam filter holds a message. Leave empty to send only to TO.
+const COPY_TO = 'ariveyaglobal@gmail.com';
+
+// Shown when the web app URL is opened in a browser: confirms which code is deployed.
+const VERSION = '2026-12-11';
+
 // Optional: ID of a Google Sheet to keep a log of every enquiry (the long id in the
 // sheet's URL). Leave empty to skip logging.
 const SHEET_ID = '';
@@ -68,6 +75,7 @@ function doPost(e) {
 
     MailApp.sendEmail({
       to: TO,
+      ...(COPY_TO ? { cc: COPY_TO } : {}),
       replyTo: data.email,
       name: 'AriVeya Global Website',
       subject: 'Website enquiry: ' + data.product + ' — ' + data.name +
@@ -94,7 +102,7 @@ function doPost(e) {
 
 // Visiting the web app URL in a browser shows this, which confirms the deployment works.
 function doGet() {
-  return json_({ ok: true, service: 'AriVeya enquiry mailer' });
+  return json_({ ok: true, service: 'AriVeya enquiry mailer', version: VERSION });
 }
 
 // Run this once from the editor to grant permission and send yourself a test email.
