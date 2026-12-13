@@ -46,7 +46,11 @@ This keeps the same URL. (Creating a *new deployment* instead gives a new URL th
 ## Options in `enquiry.gs`
 
 - `TO`: where enquiries go.
-- `SHEET_ID`: paste a Google Sheet's id to also log every enquiry as a row (handy backup).
+- `SHEET_ID`: paste a Google Sheet's id to also log every enquiry as a row. Recommended: the row is written
+  before the email is sent, so an enquiry is kept even if the email fails, and when the hourly or daily
+  sending limit is reached the enquiry is still saved (marked "NOT emailed") and the visitor sees success.
+  Create the sheet in the same Google account, copy the long id from its URL, paste it, save, run
+  **testSend** once (Google asks for the new Sheets permission), then redeploy as a new version.
 - `MAX_PER_HOUR`, `SAME_EMAIL_COOLDOWN_S`: spam limits. Free Gmail allows about 100 script emails a day.
 
 ## How it fits together
