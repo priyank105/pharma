@@ -24,8 +24,7 @@ Until the web app URL is added to the form, the form keeps its old behaviour (op
    - Execute as: **Me**
    - Who has access: **Anyone**
    - **Deploy**, then copy the **Web app URL** (ends in `/exec`).
-6. Open the URL in a browser: you should see `{"ok":true,"service":"AriVeya enquiry mailer","version":"…"}`.
-   The `version` must match `VERSION` in `enquiry.gs`; if it doesn't, the deployment is running old code.
+6. Open the URL in a browser: you should see `{"ok":true,"service":"AriVeya enquiry mailer"}`.
 7. Put the URL in `dist/enquiry.html` on the form: `data-endpoint="https://script.google.com/macros/s/…/exec"`,
    then commit and push.
 
@@ -39,15 +38,14 @@ This keeps the same URL. (Creating a *new deployment* instead gives a new URL th
 - The editor's **Run testSend** uses the latest saved code; the website uses the **deployed version**,
   which runs as the account that deployed it ("Execute as: Me"). Deploy while signed in as
   ariveyaglobal@gmail.com, and redeploy as a new version after every change.
-- Open the web app URL and check `version` matches the code.
+- Open the web app URL and check it answers `{"ok":true,…}`.
 - **Executions** (left sidebar) lists every `doPost` from the website, with errors.
 - info@ariveyaglobal.in is GoDaddy mail; check its Junk folder. Throwaway addresses such as
   yopmail in the form's email field (used as Reply-To) are likely to be filtered.
 
 ## Options in `enquiry.gs`
 
-- `TO`: where enquiries go. `COPY_TO`: a second address that gets a copy (cc) of every enquiry.
-- `VERSION`: bump it whenever you change the script, then check the web app URL shows the new value after redeploying.
+- `TO`: where enquiries go.
 - `SHEET_ID`: paste a Google Sheet's id to also log every enquiry as a row (handy backup).
 - `MAX_PER_HOUR`, `SAME_EMAIL_COOLDOWN_S`: spam limits. Free Gmail allows about 100 script emails a day.
 
