@@ -2,6 +2,10 @@ const menu = document.querySelector('.menu');
 const navigation = document.querySelector('#navigation');
 const quote = document.querySelector('#quote');
 
+// Analytics events for Google Tag Manager (see the GTM snippet in each page's <head>).
+window.dataLayer = window.dataLayer || [];
+const track = (event, data) => window.dataLayer.push(Object.assign({ event }, data));
+
 menu.addEventListener('click', () => {
   const expanded = menu.getAttribute('aria-expanded') === 'true';
   menu.setAttribute('aria-expanded', String(!expanded));
@@ -97,6 +101,7 @@ if (quote) {
       });
       const result = await response.json();
       if (result.ok) {
+        track('enquiry_submit', { product: values.get('product'), destination: values.get('destination') });
         quote.reset();
         showStatus('success', 'Thank you. Your enquiry has been sent to the AriVeya export team, and we will reply to ' +
           values.get('email') + ' with product options and a quotation.');
@@ -128,3 +133,37 @@ if (toTop) {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 }
+
+// Contact clicks (email, phone, WhatsApp) as a GTM event.
+document.addEventListener('click', (event) => {
+  const link = event.target.closest('a[href^="mailto:"], a[href^="tel:"], a[href*="wa.me/"]');
+  if (!link) return;
+  const href = link.getAttribute('href');
+  const method = href.startsWith('mailto:') ? 'email' : href.startsWith('tel:') ? 'phone' : 'whatsapp';
+  track('contact_click', { contact_method: method, link_url: href });
+});
+
+// Analytics consent banner. Shown once to visitors in European time zones, where analytics
+// is off by default (Consent Mode defaults are in each page's <head>). The choice is remembered.
+(() => {
+  let saved = null;
+  try { saved = localStorage.getItem('analytics-consent'); } catch (e) { return; }
+  const zone = (Intl.DateTimeFormat().resolvedOptions().timeZone || '');
+  if (saved || !zone.startsWith('Europe/')) return;
+  const bar = document.createElement('div');
+  bar.className = 'consent-bar';
+  bar.setAttribute('role', 'region');
+  bar.setAttribute('aria-label', 'Cookie consent');
+  bar.innerHTML = '<p>We use Google Analytics cookies to understand how visitors use this site. Is that OK?</p>' +
+    '<div><button type="button" class="button gold" data-consent="granted">Accept</button>' +
+    '<button type="button" class="button outline" data-consent="denied">Decline</button></div>';
+  bar.addEventListener('click', (event) => {
+    const choice = event.target.closest('[data-consent]');
+    if (!choice) return;
+    const value = choice.dataset.consent;
+    try { localStorage.setItem('analytics-consent', value); } catch (e) {}
+    if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: value });
+    bar.remove();
+  });
+  document.body.appendChild(bar);
+})();

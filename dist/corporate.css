@@ -498,3 +498,11 @@
 .corporate .nav .brand{min-width:0}
 @media(max-width:360px){.corporate .header .brand img{width:62px;height:38px}.corporate .header .brand{font-size:1.15rem;gap:6px}.menu{padding:7px 10px}}
 @media(max-width:300px){.bn-healthier{white-space:normal}.bn-markets-grid .bn-flags{gap:10px 8px}}
+
+/* Analytics consent banner (site.js, European visitors only) */
+.consent-bar{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;max-width:760px;margin:0 auto;padding:16px 20px;border-radius:10px;background:#10251c;color:#f6f3ea;box-shadow:0 10px 30px #0004}
+.consent-bar p{flex:1 1 260px;min-width:0;margin:0;font-size:.92rem;line-height:1.5}
+.consent-bar div{display:flex;flex-wrap:wrap;gap:10px}
+.consent-bar .button{padding:.6rem 1.1rem}
+.consent-bar .button.outline{background:transparent;color:#f6f3ea;border:1px solid #f6f3ea80}
+@media(max-width:360px){.consent-bar{left:8px;right:8px;bottom:8px;padding:12px 14px}}
