@@ -2,9 +2,8 @@ const menu = document.querySelector('.menu');
 const navigation = document.querySelector('#navigation');
 const quote = document.querySelector('#quote');
 
-// Analytics events for Google Tag Manager (see the GTM snippet in each page's <head>).
-window.dataLayer = window.dataLayer || [];
-const track = (event, data) => window.dataLayer.push(Object.assign({ event }, data));
+// Google Analytics events (gtag is set up in each page's <head>).
+const track = (event, data) => { if (typeof window.gtag === 'function') window.gtag('event', event, data); };
 
 menu.addEventListener('click', () => {
   const expanded = menu.getAttribute('aria-expanded') === 'true';
@@ -134,7 +133,7 @@ if (toTop) {
   });
 }
 
-// Contact clicks (email, phone, WhatsApp) as a GTM event.
+// Contact clicks (email, phone, WhatsApp) as a Google Analytics event.
 document.addEventListener('click', (event) => {
   const link = event.target.closest('a[href^="mailto:"], a[href^="tel:"], a[href*="wa.me/"]');
   if (!link) return;
