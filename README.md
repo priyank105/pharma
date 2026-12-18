@@ -65,7 +65,7 @@ gh run list -R priyank105/pharma -L 3
 
 ## Contact details used on the site
 
-- Email: info@ariveyaglobal.in, ariveyaglobal@gmail.com
+- Email: info@ariveyaglobal.in
 - Phone / WhatsApp: +91 90049 09849 (WhatsApp buttons on the home, About and Enquiry pages; not in the footer)
 - Website: www.ariveyaglobal.in
 - Lalitpur, India
